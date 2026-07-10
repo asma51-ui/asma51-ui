@@ -1,6 +1,6 @@
+# About-Me
 <div align="center">
 
-![Header](https://capsule-render.com/api?type=waving&color=0:0f0524,50:3b0764,100:1e1b4b&height=220&section=header&text=Hi%20There,%20I'm%20Asma%20Sikandar&fontSize=38&fontColor=e9d5ff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20IT%20Services%20Manager%20%7C%20MERN%20%2B%20AI%20Integrations&descAlignY=55&descSize=16)
 
 <a href="https://github.com/asmasikandar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(MERN+%2B+Next.js);Building+AI-powered+web+applications;Data+Analytics+%26+Business+Insights;Fresh+CS+Graduate+%7C+University+of+Sargodha" alt="Typing SVG" />
@@ -165,43 +165,16 @@ Completed a virtual simulation applying exploratory data analysis and forensic t
 
 ---
 
-### 📜 Certifications
-
-**Deloitte (Forage)**
-- Data Analytics Consultant Virtual Simulation ![badge](https://img.shields.io/badge/Deloitte-Forage-6D28D9?style=flat-square&logo=deloitte&logoColor=white)
-
-> *Add your coding profile links (LeetCode, HackerRank, etc.) here if you have them — this section was left out since none were listed on your CV.*
 
 ---
 
-### 📊 GitHub Analytics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=asmasikandar&show_icons=true&theme=dark&hide_border=true&bg_color=0f0524&title_color=a78bfa&icon_color=8b5cf6&text_color=e9d5ff" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=asmasikandar&theme=dark&hide_border=true&background=0f0524&ring=8b5cf6&fire=a78bfa&currStreakLabel=e9d5ff" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmasikandar&layout=compact&theme=dark&hide_border=true&bg_color=0f0524&title_color=a78bfa&text_color=e9d5ff" width="60%" />
-
-</div>
 
 ---
 
-### 🏅 GitHub Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=asmasikandar&theme=algolia&no-frame=true&margin-w=10&column=7" />
-
-</div>
 
 ---
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=asmasikandar&theme=react-dark&bg_color=0f0524&color=a78bfa&line=8b5cf6&point=e9d5ff" width="100%" />
 
 </div>
 
@@ -243,6 +216,6 @@ Open To:   Full-time Full-Stack Developer roles, collaborations
 
 *"Good code ships. Great code ships and still makes sense six months later."*
 
-![Footer](https://capsule-render.com/api?type=waving&color=0:1e1b4b,50:3b0764,100:0f0524&height=120&section=footer)
+
 
 </div>
